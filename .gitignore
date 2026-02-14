@@ -1,0 +1,12 @@
+# Eagle backup files
+*.b#*
+*.s#*
+*.l#*
+
+# Eagle auto-generated files
+*.erc
+*.drc
+*.pro
+*.job
+*.gpi
+*.dri
