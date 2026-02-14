@@ -2,6 +2,13 @@
 
 ESP8266-07 module breakout board design v2.0 in Eagle CAD.
 
+## Preview
+
+### 3D PCB View
+![3D PCB](untitled-3d.png)
+
+### Schematic
+![Schematic](untitled-schematic.png)
 ## Features
 - ESP8266-07 WiFi module support
 - GPIO pins broken out
